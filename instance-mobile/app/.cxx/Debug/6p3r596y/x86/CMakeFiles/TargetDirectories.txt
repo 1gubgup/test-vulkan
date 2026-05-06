@@ -1,0 +1,4 @@
+D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/x86/CMakeFiles/native_app_glue.dir
+D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/x86/CMakeFiles/ssbo_test.dir
+D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/x86/CMakeFiles/edit_cache.dir
+D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/x86/CMakeFiles/rebuild_cache.dir

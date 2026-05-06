@@ -1,0 +1,33 @@
+{
+  "buildFiles": [
+    "D:\\test-vulkan\\ssbo-mobile\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\cmake\\4.1.2\\bin\\ninja.exe",
+      "-C",
+      "D:\\test-vulkan\\ssbo-mobile\\app\\.cxx\\Debug\\6p3r596y\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\cmake\\4.1.2\\bin\\ninja.exe",
+    "-C",
+    "D:\\test-vulkan\\ssbo-mobile\\app\\.cxx\\Debug\\6p3r596y\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "ssbo_test::@6890427a1f51a3e7e1df": {
+      "artifactName": "ssbo_test",
+      "abi": "x86",
+      "output": "D:\\test-vulkan\\ssbo-mobile\\app\\build\\intermediates\\cxx\\Debug\\6p3r596y\\obj\\x86\\libssbo_test.so",
+      "runtimeFiles": []
+    },
+    "native_app_glue::@6890427a1f51a3e7e1df": {
+      "artifactName": "native_app_glue",
+      "abi": "x86",
+      "output": "D:\\test-vulkan\\ssbo-mobile\\app\\.cxx\\Debug\\6p3r596y\\x86\\libnative_app_glue.a",
+      "runtimeFiles": []
+    }
+  }
+}

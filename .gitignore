@@ -1,0 +1,47 @@
+# ============================================================
+# PC 端：CMake / MSVC 编译产物
+# ============================================================
+instance-PC/build/
+
+# ============================================================
+# Android 端：Gradle 编译产物
+# ============================================================
+instance-mobile/app/build/
+instance-mobile/build/
+
+# Android 本地配置（含你电脑上 SDK 路径，不能共享）
+instance-mobile/local.properties
+
+# Gradle 缓存
+.gradle/
+instance-mobile/.gradle/
+
+# ============================================================
+# IDE 配置（按你用的 IDE 取消注释）
+# ============================================================
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+
+# CLion
+cmake-build-*/
+
+# ============================================================
+# 操作系统产生的垃圾文件
+# ============================================================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ============================================================
+# 说明：以下文件【保留】，不要 ignore
+# ============================================================
+# instance-PC/shaders/*.spv      ← 保留！没有 Vulkan SDK 的人无法自己编译
+# instance-mobile/app/src/main/assets/shaders/*.spv  ← 同上
+# instance-mobile/gradle/wrapper/gradle-wrapper.jar  ← 保留！别人 clone 后需要它启动 Gradle
+# instance-mobile/gradle/wrapper/gradle-wrapper.properties ← 保留

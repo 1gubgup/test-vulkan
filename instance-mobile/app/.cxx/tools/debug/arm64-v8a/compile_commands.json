@@ -1,0 +1,26 @@
+[
+{
+  "directory": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a",
+  "command": "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/windows-x86_64/sysroot -IC:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -fno-limit-debug-info  -fPIC -o CMakeFiles\\native_app_glue.dir\\C_\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\sources\\android\\native_app_glue\\android_native_app_glue.c.o -c C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\sources\\android\\native_app_glue\\android_native_app_glue.c",
+  "file": "C:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue/android_native_app_glue.c",
+  "output": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a/CMakeFiles/native_app_glue.dir/C_/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue/android_native_app_glue.c.o"
+},
+{
+  "directory": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a",
+  "command": "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dssbo_test_EXPORTS -ID:/test-vulkan/ssbo-mobile/app/src/main/cpp -IC:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\ssbo_test.dir\\main.cpp.o -c D:\\test-vulkan\\ssbo-mobile\\app\\src\\main\\cpp\\main.cpp",
+  "file": "D:/test-vulkan/ssbo-mobile/app/src/main/cpp/main.cpp",
+  "output": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a/CMakeFiles/ssbo_test.dir/main.cpp.o"
+},
+{
+  "directory": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a",
+  "command": "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dssbo_test_EXPORTS -ID:/test-vulkan/ssbo-mobile/app/src/main/cpp -IC:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\ssbo_test.dir\\VulkanContext.cpp.o -c D:\\test-vulkan\\ssbo-mobile\\app\\src\\main\\cpp\\VulkanContext.cpp",
+  "file": "D:/test-vulkan/ssbo-mobile/app/src/main/cpp/VulkanContext.cpp",
+  "output": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a/CMakeFiles/ssbo_test.dir/VulkanContext.cpp.o"
+},
+{
+  "directory": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a",
+  "command": "C:\\Users\\jinghanliu\\AppData\\Local\\Android\\Sdk\\ndk\\30.0.14904198\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=aarch64-none-linux-android26 --sysroot=C:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dssbo_test_EXPORTS -ID:/test-vulkan/ssbo-mobile/app/src/main/cpp -IC:/Users/jinghanliu/AppData/Local/Android/Sdk/ndk/30.0.14904198/sources/android/native_app_glue -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\ssbo_test.dir\\SSBORenderer.cpp.o -c D:\\test-vulkan\\ssbo-mobile\\app\\src\\main\\cpp\\SSBORenderer.cpp",
+  "file": "D:/test-vulkan/ssbo-mobile/app/src/main/cpp/SSBORenderer.cpp",
+  "output": "D:/test-vulkan/ssbo-mobile/app/.cxx/Debug/6p3r596y/arm64-v8a/CMakeFiles/ssbo_test.dir/SSBORenderer.cpp.o"
+}
+]

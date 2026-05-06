@@ -1,0 +1,4 @@
+D:/ssbo/app/.cxx/Debug/w1b731z2/x86/CMakeFiles/native_app_glue.dir
+D:/ssbo/app/.cxx/Debug/w1b731z2/x86/CMakeFiles/ssbo_test.dir
+D:/ssbo/app/.cxx/Debug/w1b731z2/x86/CMakeFiles/edit_cache.dir
+D:/ssbo/app/.cxx/Debug/w1b731z2/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1 @@
+D:\test-vulkan\ssbo-mobile\app\build\intermediates\cxx\Debug\6p3r596y\obj\x86
